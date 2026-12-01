@@ -7,6 +7,7 @@ return {
   -- 核心编辑增强 (始终加载)
   { import = "astrocommunity.editing-support.vim-visual-multi" },
   { import = "astrocommunity.editing-support.bigfile-nvim" },
+  { import = "astrocommunity.editing-support.conform-nvim" },
   { import = "astrocommunity.recipes.cache-colorscheme" },
   { import = "astrocommunity.split-and-window.mini-map" },
   { import = "astrocommunity.scrolling.nvim-scrollbar" },

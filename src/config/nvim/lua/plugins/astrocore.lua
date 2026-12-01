@@ -16,6 +16,9 @@ return {
         ["dae"] = "conf",
         ["env"] = "conf",
       },
+      filename = {
+        ["deploy.conf"] = "sh",
+      },
     },
     sessions = {
       autosave = { cwd = true, last = false },

@@ -46,6 +46,21 @@
 #     end
 # end
 
+function www --description 'cd to /srv/http/<name>'
+    if test (count $argv) -ne 1
+        echo 'usage: www <name>' >&2
+        return 1
+    end
+    set -l dir /srv/http/$argv[1]
+    if not test -d $dir
+        echo "www: no such directory: $dir" >&2
+        return 1
+    end
+    builtin cd $dir
+end
+
+complete -c www -f -a '(command ls -1 /srv/http 2>/dev/null)' -d 'web root'
+
 function y
     set tmp (mktemp -t "yazi-cwd.XXXXXX")
     yazi $argv --cwd-file="$tmp"
