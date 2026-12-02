@@ -51,6 +51,8 @@ set -gx GLFW_IM_MODULE ibus
 
 # etc
 set -gx ANDROID_USER_HOME "$XDG_DATA_HOME/android"
+set -gx ANDROID_HOME "$XDG_DATA_HOME/android-sdk"
+set -gx ANDROID_SDK_ROOT "$ANDROID_HOME"
 set -gx PYTHONPYCACHEPREFIX "$XDG_CACHE_HOME/python"
 set -gx WECHAT_DATA_DIR "$XDG_DATA_HOME/wechat"
 set -gx W3M_DIR "$XDG_STATE_HOME/w3m"
@@ -88,6 +90,9 @@ set -gx MAVEN_ARGS "--settings $XDG_CONFIG_HOME/maven/settings.xml"
 set -gx KOTLIN_HOME /usr/share/kotlin
 set -gx GRADLE_USER_HOME "$XDG_DATA_HOME/gradle"
 
+# omp: keep state under XDG
+set -gx PI_CONFIG_DIR ".local/share/omp"
+
 # go
 set -gx GOPATH "$XDG_DATA_HOME/go"
 set -gx GOBIN "$GOPATH/bin"
@@ -118,3 +123,6 @@ set -gx DOTNET_CLI_HOME "$XDG_DATA_HOME/dotnet"
 
 prepend_path "$HOME/.local/bin"
 prepend_path "$GOBIN"
+prepend_path "$ANDROID_HOME/cmdline-tools/latest/bin"
+prepend_path "$ANDROID_HOME/platform-tools"
+prepend_path "$ANDROID_HOME/emulator"

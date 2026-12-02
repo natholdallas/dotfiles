@@ -38,10 +38,10 @@ return {
     opts = {
       filesystem = {
         filtered_items = {
-          hide_dotfiles = false, -- ❗不隐藏 . 开头文件
-          hide_gitignored = true, -- ✅ 只隐藏 gitignore 里的
-          hide_hidden = false, -- 不隐藏系统隐藏文件（Linux）
-          hide_by_name = { ".git" }, -- 通过文件名隐藏
+          hide_dotfiles = true, -- . 开头文件
+          hide_gitignored = true, -- gitignore
+          hide_hidden = false, -- 系统隐藏文件
+          hide_by_name = { ".git" }, -- 文件名隐藏
         },
       },
     },

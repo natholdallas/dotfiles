@@ -48,10 +48,6 @@ if type -q yarn
     alias yarn="yarn --use-yarnrc $XDG_CONFIG_HOME/yarn/config"
 end
 
-if type -q adb
-    alias adb="HOME=$XDG_DATA_HOME/android adb"
-end
-
 if type -q wget
     alias wget="wget --hsts-file=$XDG_CACHE_HOME/wget-hsts"
 end
