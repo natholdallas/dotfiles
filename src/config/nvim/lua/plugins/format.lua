@@ -6,6 +6,8 @@ return {
       formatters_by_ft = {
         sh = { "shfmt" },
         bash = { "shfmt" },
+        markdown = { "prettierd" },
+        ["markdown.mdx"] = { "prettierd" },
       },
       formatters = {
         shfmt = { prepend_args = { "-i", "2" } },

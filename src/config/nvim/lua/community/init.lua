@@ -14,6 +14,7 @@ return {
 
   -- 配置文件增强
   { import = "astrocommunity.pack.yaml" },
+  { import = "astrocommunity.pack.markdown" },
 
   -- 只有当系统安装了对应编译器/解释器时才加载的拓展包
   has "lua" and { import = "astrocommunity.pack.lua" } or nil,

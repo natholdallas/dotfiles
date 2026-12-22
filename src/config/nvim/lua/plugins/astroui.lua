@@ -45,6 +45,9 @@ return {
       terminal_colors = true,
 
       group_overrides = {
+        -- vscode.nvim eb4d822 (2026-09) 把 @variable 改成 Normal 前景色，
+        -- 导致 ctx/os.Interrupt 等标识符全白；恢复旧版浅蓝（@lsp.type.variable 是它的 link）
+        ["@variable"] = { fg = "#9cdcfe" },
         TelescopeNormal = { bg = "#171717" },
         TabLineFill = { bg = "#171717" },
         StatusLine = { bg = "#1e1e1e" },
