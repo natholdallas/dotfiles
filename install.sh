@@ -9,7 +9,7 @@ backup="${DOTFILES_BACKUP:-$loc/share/dotfiles-backup}"
 config_dirs=(
     Code JetBrains Kvantum MangoHud atuin fastfetch
     fcitx5 fish fontconfig kitty maven mpv neovide
-    npm nvim opencode wezterm yazi
+    npm nvim opencode systemd wezterm yazi
 )
 config_files=(starship.toml wgetrc)
 local_dirs=(bin "share/applications" "share/fonts")
